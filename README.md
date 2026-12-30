@@ -45,6 +45,9 @@ design reference from the reference app.
 4. Build screens with the component recipes in `UI_SYSTEM.md` §7. Never introduce a shadow, a raw border width, a visible scrollbar, or a non-token radius.
 5. Verify on a real device + browser before declaring done.
 
-## License
+## License & ownership
 
-MIT — see [`LICENSE`](./LICENSE).
+**Proprietary — all rights reserved.** This design system was created by and belongs to Manish Kumar.
+It is **not** open-source and is **not** licensed to any third party: no permission is granted to use,
+copy, modify, or distribute it without the owner's prior, explicit, written permission. See
+[`LICENSE`](./LICENSE).
